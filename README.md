@@ -12,6 +12,6 @@
 
 <br><br>
 
-🚗 Currently: Technical Support Specialist at Brighton Area Schools (2024)
+🚗 Currently: Full-Stack Web Developer at Brighton Area Schools (2024)
 
 <img align="center" src="github-user-contribution.svg"/>
