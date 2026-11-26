@@ -12,6 +12,7 @@
 
 <br><br>
 ☕️ Currently: HPC System Administrator at Michigan State University (2026)
+
 Previously: Full-Stack Web Developer at Brighton Area Schools (2024)
 
 <img align="center" src="github-user-contribution.svg"/>
